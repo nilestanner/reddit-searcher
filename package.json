@@ -18,7 +18,7 @@
     "free-text-api": "^1.4.0",
     "lodash": "^4.17.13",
     "mongodb": "^3.2.7",
-    "nodemon": "^1.19.1",
+    "nodemon": "^3.1.14",
     "request": "^2.88.0"
   }
 }
